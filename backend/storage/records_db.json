@@ -1,0 +1,20 @@
+[
+  {
+    "id": "CIESPAL-DOC-0001",
+    "marc_020a_isbn": "978-9978-55-194-4",
+    "marc_245a_title": "La Comunicación Popular y Comunitaria en el Siglo XXI",
+    "marc_245b_subtitle": "Memorias y prospectiva de la mediación social en América Latina",
+    "marc_100a_author_main": "Beltrán, Luis Ramiro",
+    "marc_700a_authors_sec": "Kaplún, Mario; Pasquali, Antonio",
+    "marc_264a_place": "Quito, Ecuador",
+    "marc_264b_publisher": "Ediciones CIESPAL",
+    "marc_264c_year": "2021",
+    "marc_300a_pages": "284 p. : il. ; 24 cm",
+    "marc_650a_keywords": "Comunicación Popular; Mediateca CIESPAL; Periodismo; América Latina",
+    "marc_520a_abstract": "Estudio analítico integral sobre la evolución de la comunicación comunitaria e industrias culturales en la región andina. Contiene síntesis histórica de las publicaciones de CIESPAL entre 1960 y 2020.",
+    "marc_856u_url": "http://localhost:8000/storage/uploads/sample_ciespal_doc.pdf",
+    "raw_ocr_text": "CENTRO INTERNACIONAL DE ESTUDIOS SUPERIORES DE COMUNICACION PARA AMERICA LATINA...",
+    "is_verified": true,
+    "created_at": "2026-08-01T14:41:51.481119"
+  }
+]
